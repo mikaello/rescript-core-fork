@@ -194,7 +194,7 @@ See [`Array.reverse`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Re
 let someArray = ["hi", "hello"]
 someArray->Array.reverse
 
-Console.log(someArray) // ["hello", "h1"]
+Console.log(someArray) // ["hello", "hi"]
 ```
 */
 @send
@@ -908,8 +908,8 @@ See [`Array.toReversed`](https://developer.mozilla.org/en-US/docs/Web/JavaScript
 let someArray = ["hi", "hello"]
 let reversed = someArray->Array.toReversed
 
-Console.log(reversed) // ["hello", "h1"]
-Console.log(someArray) // ["h1", "hello"]. Original unchanged
+Console.log(reversed) // ["hello", "hi"]
+Console.log(someArray) // ["hi", "hello"]. Original unchanged
 ```
 */
 @send
